@@ -2354,6 +2354,87 @@
       "totalVolume": 8205,
       "avgIntensity": 82,
       "analysis": "Volume 8.205 kg, intensità media 82%, INOL 6.32. Record: squat frontale 60 kg 6x6 (2.160 kg, e1RM 72 nuovo massimo), floor press 80 kg 6x6 (2.880 kg, record volume), rematore 80 kg 4x6 (1.920 kg, record volume e 6 reps a 80 kg oltre il 4RM). Trazioni BW 3x5 1.245 kg. Prossima: squat frontale 62,5 kg 5x5, floor press 82,5 kg 5x5, rematore 82,5 kg 4x5, trazioni +8 kg 4x3."
+    },
+    {
+      "date": "2026-11-30",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            }
+          ],
+          "notes": "90 kg 5,5,5, poi 120 kg 3x5"
+        },
+        {
+          "name": "Military press con kettlebell (2x20 kg)",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            }
+          ],
+          "notes": "2 KB da 20 kg (40 kg totali), 5,5,5,5"
+        }
+      ],
+      "notes": "",
+      "totalVolume": 3950,
+      "avgIntensity": 71,
+      "analysis": "Volume 3950 kg, intensità media 71%, INOL 2.05. Stacco 3.150 kg: 90 kg 3x5 + 120 kg 5x3 (86%), e1RM 132. KB press 2x20 kg 4x5, 800 kg (66%). Seduta di scarico rispetto al 24/11 (stacco 120 kg 6x5). Prossima: stacco 125 kg 5x3, KB press 2x24 kg 5x5."
     }
   ]
 }
