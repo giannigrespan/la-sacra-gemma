@@ -2024,6 +2024,98 @@
       "analysis": "Volume 6465 kg, intensità media 74% (esclusa RDL senza massimale di riferimento), INOL 2.84. Floor press 3.200 kg: record di volume al momento (prima 2.270 kg il 5/11), 80 kg 5x5+4 con e1RM 93,3. RDL a una gamba 2x32 kg 3x5 per gamba, 1.920 kg. KB press 2x24 3x3 432 kg, leggero (79%). Trazioni BW 3-4-4, 913 kg. Seduta registrata a posteriori il 30/11."
     },
     {
+      "date": "2026-11-19",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "40x6, poi 50 kg 5,5,5"
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere: 40x5, poi 50 kg 5,5,5"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "70x5, poi 80 kg 5,5,5,5"
+        }
+      ],
+      "notes": "Registrata a posteriori (inviata il 30/11).",
+      "totalVolume": 3890,
+      "avgIntensity": 72,
+      "analysis": "Volume 3890 kg, intensità media 72%, INOL 2.51. Squat frontale 990 kg (50 kg 3x5, 71%), military press con bilanciere 950 kg (50 kg 3x5, e1RM 58,3), floor press 1.950 kg (80 kg 4x5, e1RM 93,3). Seduta di carico moderato, il giorno dopo quella del 18/11. Registrata a posteriori il 30/11."
+    },
+    {
       "date": "2026-11-24",
       "exercises": [
         {
