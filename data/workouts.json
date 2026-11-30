@@ -1891,6 +1891,139 @@
       "analysis": "Sessione di 6.297 kg, intensità media 80%, INOL 4,75 (molto duro), volume relativo 65,2, nonostante il raffreddore. Stacco 90×5 ×2, 120×3, poi 125 kg 6×3: 31 rep, 3.510 kg, 81% medio (89% sui set da 125), INOL 2,17, e1RM 137,5 kg. Record: 125 kg è il carico di lavoro più alto nel diario (prima 120 kg del 10/11), con 18 rep invece delle 15 previste (5×3). Military press KB 2x24, 3 ladder 1-2-3-4-5 / 1-2-3-4-3 / 1-2-3-4-3: 41 rep, 1.968 kg, 79%, INOL 1,95, e1RM 56,0 kg. Record di volume sull'esercizio (prima 35 rep e 1.680 kg del 2/11), e prima serie da 5 dentro un ladder. Trazioni +8 kg (91 kg) 3×3: 9 rep, 819 kg, 86%, INOL 0,63, e1RM 100,1 kg, pari al miglior risultato con zavorra. Prossima volta: stacco 130 kg 5×2 oppure 125 kg 5×4; press KB 3 ladder fino a 5 completi; trazioni +8 kg 4×3. Con il raffreddore, domani riposo o bici facile."
     },
     {
+      "date": "2026-11-18",
+      "exercises": [
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "40x8, 70x8, poi 80 kg 5,5,5,5,5,4"
+        },
+        {
+          "name": "Romanian deadlift a una gamba con kettlebell (2x32 kg)",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            }
+          ],
+          "notes": "Gamba avanti, 2 KB da 32 kg (64 kg totali), 3x5 per gamba"
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "3, 3, 3"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "Corpo libero (83 kg)"
+        }
+      ],
+      "notes": "Registrata a posteriori (inviata il 30/11).",
+      "totalVolume": 6465,
+      "avgIntensity": 74,
+      "analysis": "Volume 6465 kg, intensità media 74% (esclusa RDL senza massimale di riferimento), INOL 2.84. Floor press 3.200 kg: record di volume al momento (prima 2.270 kg il 5/11), 80 kg 5x5+4 con e1RM 93,3. RDL a una gamba 2x32 kg 3x5 per gamba, 1.920 kg. KB press 2x24 3x3 432 kg, leggero (79%). Trazioni BW 3-4-4, 913 kg. Seduta registrata a posteriori il 30/11."
+    },
+    {
       "date": "2026-11-24",
       "exercises": [
         {
