@@ -1,0 +1,24 @@
+[COURSE HEADER]
+VERSION = 2
+UNITS = ENGLISH
+DESCRIPTION = A6 — Coppia 3×10 a 55 rpm (settimana 6). FTP 262 W. Lavoro di coppia: 3 ripetute da 10 minuti a 257 W (252-262 W) a 55 rpm, recupero 5 minuti a 131 W. Riscaldamento 12 min 131-197 W, defaticamento 10 min 157-118 W.
+FILE NAME = A6_coppia_3x10
+FTP = 262
+MINUTES  WATTS
+[END COURSE HEADER]
+[COURSE DATA]
+0.00	131
+12.00	197
+12.00	257
+22.00	257
+22.00	131
+27.00	131
+27.00	257
+37.00	257
+37.00	131
+42.00	131
+42.00	257
+52.00	257
+52.00	157
+62.00	118
+[END COURSE DATA]

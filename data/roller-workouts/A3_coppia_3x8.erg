@@ -1,0 +1,24 @@
+[COURSE HEADER]
+VERSION = 2
+UNITS = ENGLISH
+DESCRIPTION = A3 — Coppia 3×8 a 55 rpm (settimana 3). FTP 262 W. Lavoro di coppia: 3 ripetute da 8 minuti a 250 W (245-255 W) a 55 rpm, recupero 5 minuti a 131 W. Riscaldamento 12 min 131-197 W, defaticamento 10 min 157-118 W.
+FILE NAME = A3_coppia_3x8
+FTP = 262
+MINUTES  WATTS
+[END COURSE HEADER]
+[COURSE DATA]
+0.00	131
+12.00	197
+12.00	250
+20.00	250
+20.00	131
+25.00	131
+25.00	250
+33.00	250
+33.00	131
+38.00	131
+38.00	250
+46.00	250
+46.00	157
+56.00	118
+[END COURSE DATA]

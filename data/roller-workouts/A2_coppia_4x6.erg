@@ -1,0 +1,28 @@
+[COURSE HEADER]
+VERSION = 2
+UNITS = ENGLISH
+DESCRIPTION = A2 — Coppia 4×6 a 55 rpm (settimana 2). FTP 262 W. Lavoro di coppia: 4 ripetute da 6 minuti a 250 W (245-255 W) a 55 rpm, recupero 5 minuti a 131 W. Riscaldamento 12 min 131-197 W, defaticamento 10 min 157-118 W.
+FILE NAME = A2_coppia_4x6
+FTP = 262
+MINUTES  WATTS
+[END COURSE HEADER]
+[COURSE DATA]
+0.00	131
+12.00	197
+12.00	250
+18.00	250
+18.00	131
+23.00	131
+23.00	250
+29.00	250
+29.00	131
+34.00	131
+34.00	250
+40.00	250
+40.00	131
+45.00	131
+45.00	250
+51.00	250
+51.00	157
+61.00	118
+[END COURSE DATA]

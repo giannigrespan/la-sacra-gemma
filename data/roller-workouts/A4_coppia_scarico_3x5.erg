@@ -1,0 +1,24 @@
+[COURSE HEADER]
+VERSION = 2
+UNITS = ENGLISH
+DESCRIPTION = A4 — Coppia scarico 3×5 a 55 rpm (settimana 4). Settimana di scarico. FTP 262 W. Lavoro di coppia: 3 ripetute da 5 minuti a 240 W (235-245 W) a 55 rpm, recupero 5 minuti a 131 W. Riscaldamento 12 min 131-197 W, defaticamento 10 min 157-118 W.
+FILE NAME = A4_coppia_scarico_3x5
+FTP = 262
+MINUTES  WATTS
+[END COURSE HEADER]
+[COURSE DATA]
+0.00	131
+12.00	197
+12.00	240
+17.00	240
+17.00	131
+22.00	131
+22.00	240
+27.00	240
+27.00	131
+32.00	131
+32.00	240
+37.00	240
+37.00	157
+47.00	118
+[END COURSE DATA]
