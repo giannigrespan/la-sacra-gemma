@@ -17,17 +17,32 @@ Se non chiudi l'ultima ripetuta, alla seduta successiva ripeti lo stesso step pr
 
 Alla settimana 7 è previsto un retest (20 minuti a ritmo regolare, partendo da circa 255 W).
 
-## Formati dei file
+## Formati dei file e cartelle
 
-Non risulta una documentazione ufficiale pubblica del computerino/app UAU sui formati di allenamento strutturato accettati. Per questo ogni seduta è fornita in due formati:
+Il computerino è un **Wahoo**. Ogni seduta (stessi nomi base `A1_soglia_3x10` … `B6_vo2max_6x4`, FTP 262 W) è disponibile in quattro formati:
 
-- **`.zwo`** (Zwift Workout, XML) — i target sono in frazione della FTP. **Imposta la FTP a 262 W** prima di partire, altrimenti i watt non coincidono con il piano.
-- **`.erg`** (CompuTrainer / Golden Cheetah) — i target sono già in **watt assoluti** calcolati su FTP 262 W. La riga `FTP = 262` è nel file; non dipende dalla FTP del dispositivo.
+| Cartella | Formato | Per chi |
+|----------|---------|---------|
+| `wahoo-mrc/` | `.mrc` (% FTP) | **ELEMNT, BOLT 1/2, ROAM 1/2** (e versioni precedenti alla v3) |
+| `wahoo-fit/` | `.fit` workout (watt, intervalli) | **ELEMNT ACE, BOLT 3, ROAM 3** |
+| questa cartella | `.zwo` (frazione di FTP) | Zwift e app compatibili: imposta la FTP a 262 W |
+| questa cartella | `.erg` (watt assoluti) | CompuTrainer, Golden Cheetah e app compatibili |
 
-## Come importarli nel computerino UAU
+Nei file `.mrc` i target sono in % FTP: **imposta la FTP a 262 W sul Wahoo** (app Wahoo > profilo/zone di potenza), altrimenti i watt non coincidono col piano. Nei `.fit` i target sono in watt assoluti (intervalli di lavoro con fascia, es. A1 241–249 W; recuperi 126–136 W): non dipendono dalla FTP impostata. Nei `.fit` riscaldamento (4 gradini da 3 minuti, circa 142→191 W) e defaticamento (2 gradini da 5 minuti, circa 147 e 128 W) sono a gradini, perché il formato FIT non ha rampe; i `.mrc`, `.zwo` e `.erg` usano rampe continue. Il Wahoo usa il centro di ogni fascia come potenza target in modalità ERG.
 
-1. Scarica i 12 file del formato che UAU ti lascia scegliere (se l'app parla di Zwift o di file `.zwo`, usa quelli e verifica che la FTP sia 262 W; se chiede `.erg` / watt / ERG, usa gli `.erg`).
-2. Nell'app o sul computerino: apri la sezione allenamenti / workout / importazione, seleziona il file della seduta del giorno e avvialo in modalità ERG (il rullo regola la resistenza sul target).
-3. Se UAU si collega via USB come memoria di massa, copia i file nella cartella degli allenamenti (spesso `plans`, `Workouts` o simile) e sincronizza il dispositivo.
+## Come importarli nel Wahoo
 
-Se un formato viene rifiutato, prova l'altro: tra `.zwo` e `.erg` si copre la stragrande maggioranza di app e ciclocomputer.
+**ELEMNT, BOLT 1/2, ROAM 1/2 → file `.mrc`** (metodo non ufficiale ma molto usato)
+
+1. Accendi il computerino e collegalo al computer con un cavo USB dati (deve essere acceso, non solo in carica). Si presenta come un telefono Android (MTP); su Mac serve un'app MTP come Android File Transfer.
+2. Apri la memoria del dispositivo e copia i file di `wahoo-mrc/` nella cartella `plans`.
+3. Scollega il cavo. Sul Wahoo vai in **Planned Workouts** e premi **Sync**: compare "SYNCED ALL" e gli allenamenti sono nell'elenco (ognuno col suo nome, es. "A1 Soglia 3x10").
+4. Seleziona la seduta, collega il rullo smart e avvia in modalità ERG.
+
+**ELEMNT ACE, BOLT 3, ROAM 3 → file `.fit`**
+
+1. Nell'app Wahoo sul telefono attiva l'accesso USB nelle impostazioni del dispositivo (è disattivato di default).
+2. Collega il computerino al computer via USB (acceso) e copia i file di `wahoo-fit/` nella cartella degli allenamenti pianificati (`plans`).
+3. Scollega il cavo, poi **Planned Workouts > Sync** sul dispositivo e scegli la seduta.
+
+Per `.zwo` / `.erg` (altre app o piattaforme) basta importarli dove richiesto; se un formato viene rifiutato, usa quello giusto per il tuo modello dalla tabella sopra.
