@@ -1,0 +1,24 @@
+[COURSE HEADER]
+VERSION = 2
+UNITS = ENGLISH
+DESCRIPTION = A3 — Soglia 3×12 (settimana 3). FTP 262 W. Lavoro di soglia: 3 ripetute da 12 minuti a 253 W (249-257 W), recupero 5 minuti a 131 W (50% FTP). Riscaldamento 12 min 131-197 W, defaticamento 10 min 157-118 W.
+FILE NAME = A3_soglia_3x12
+FTP = 262
+MINUTES  WATTS
+[END COURSE HEADER]
+[COURSE DATA]
+0.00	131
+12.00	197
+12.00	253
+24.00	253
+24.00	131
+29.00	131
+29.00	253
+41.00	253
+41.00	131
+46.00	131
+46.00	253
+58.00	253
+58.00	157
+68.00	118
+[END COURSE DATA]

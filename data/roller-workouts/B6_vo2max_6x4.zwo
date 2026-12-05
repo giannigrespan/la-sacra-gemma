@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>La Sacra Gemma</author>
+  <name>B6 — VO2max 6×4 (settimana 6)</name>
+  <description>Piano rulli 6 settimane, FTP 262 W (circa 3,2 W/kg). B6 — VO2max 6×4 (settimana 6). Lavoro di VO2max: 6 ripetute da 4 minuti a 299 W (293-305 W), recupero 4 minuti a 131 W (50% FTP). Riscaldamento 12 minuti progressivo da 50% a 75% FTP (131→197 W). Defaticamento 10 minuti da 60% a 45% FTP (157→118 W). Cadenza 85-95 rpm, potenza costante, senza partire troppo forte. Se non chiudi l'ultima ripetuta, alla seduta successiva ripeti lo stesso step. Durata totale 66 minuti.</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="720" PowerLow="0.50" PowerHigh="0.75"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <SteadyState Duration="240" Power="0.50"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <SteadyState Duration="240" Power="0.50"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <SteadyState Duration="240" Power="0.50"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <SteadyState Duration="240" Power="0.50"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <SteadyState Duration="240" Power="0.50"/>
+    <SteadyState Duration="240" Power="1.1412"/>
+    <Cooldown Duration="600" PowerLow="0.60" PowerHigh="0.45"/>
+  </workout>
+</workout_file>
