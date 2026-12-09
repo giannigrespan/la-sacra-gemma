@@ -2863,6 +2863,97 @@
       "totalVolume": 5750,
       "avgIntensity": 83,
       "analysis": "Volume 5.750 kg, intensità media 83%, INOL 2,80. Floor press 90 kg 5x3: 1.350 kg, 91% del massimale (e1RM 99,2), INOL 1,61, e1RM 99. RECORD: 90 kg è il carico più alto mai usato sulla floor press (prima 80 kg) ed eguaglia il massimale stimato. Military press KB 2x24 5x5: 25 rep, 1.200 kg, 79%, INOL 1,19, e1RM 56. RECORD: prima volta 5 serie piene da 5 con 2x24 (il 13/11 5,5,5,5,4,3,3). Salita sul gradone 2x20 kg 5x8 per gamba: 3.200 kg, più ripetizioni a 40 kg rispetto al 23/10 (3x6). Prossima: floor press 92,5 kg 5x3 o 90 kg 5x4, KB press 2x24 6x5 o ladder 1-2-3-4-5, step 2x24 kg 5x8."
+    },
+    {
+      "date": "2026-12-09",
+      "exercises": [
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere: 40x5, 50 kg 6x4"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            }
+          ],
+          "notes": "BW x5, poi +8 kg (91 kg totali) 6x3"
+        }
+      ],
+      "notes": "",
+      "totalVolume": 3453,
+      "avgIntensity": 76,
+      "analysis": "Volume 3.453 kg, intensità media 76%, INOL 2,44. Military press 40x5 + 50 kg 6x4: 1.400 kg, 71% del massimale (e1RM 70), INOL 0,96, e1RM 57. Ritorno a 50 kg dopo le sedute a 40 (24/11 era 6x5 a 50). Trazioni BW 5 + 8 kg 6x3: 2.053 kg, 86% (e1RM 106,2), INOL 1,49, e1RM 100. RECORD: 18 ripetizioni con +8 kg, il massimo finora (2/11 erano 17). Prossima: military press 50 kg 6x5, trazioni +8 kg 6x4 oppure +10 kg 5x3."
     }
   ]
 }
