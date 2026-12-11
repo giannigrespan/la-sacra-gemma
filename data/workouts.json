@@ -2954,6 +2954,149 @@
       "totalVolume": 3453,
       "avgIntensity": 76,
       "analysis": "Volume 3.453 kg, intensità media 76%, INOL 2,44. Military press 40x5 + 50 kg 6x4: 1.400 kg, 71% del massimale (e1RM 70), INOL 0,96, e1RM 57. Ritorno a 50 kg dopo le sedute a 40 (24/11 era 6x5 a 50). Trazioni BW 5 + 8 kg 6x3: 2.053 kg, 86% (e1RM 106,2), INOL 1,49, e1RM 100. RECORD: 18 ripetizioni con +8 kg, il massimo finora (2/11 erano 17). Prossima: military press 50 kg 6x5, trazioni +8 kg 6x4 oppure +10 kg 5x3."
+    },
+    {
+      "date": "2026-12-11",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            }
+          ],
+          "notes": "90x5, 120 kg 5x3, in split set con military press"
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere: 40x5, 50 kg 5x5, in split set con stacco"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 90,
+              "rpe": null
+            }
+          ],
+          "notes": "70x5, 90 kg 4x3, in split set con trazioni"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "BW 5x4, in split set con floor press"
+        }
+      ],
+      "notes": "Split set: stacco + military press, floor press + trazioni",
+      "totalVolume": 6790,
+      "avgIntensity": 77,
+      "analysis": "Volume 6.790 kg, intensità media 77%, INOL 4,56 (seduta impegnativa, due split set). Stacco 90x5 + 120 kg 5x3: 2.250 kg, 80%, INOL 1,19, e1RM 132; uguale al 6/12. Military press 40x5 + 50 kg 5x5: 1.450 kg, 69%, INOL 0,99, e1RM 58; torna il 5x5 pieno a 50 kg dopo il 6x4 del 9/12. Floor press 70x5 + 90 kg 4x3: 1.430 kg, 85%, INOL 1,46, e1RM 99; mantiene i 90 kg (8/12 5x3). Trazioni BW 5x4: 1.660 kg, 78%, INOL 0,92. Prossima: stacco 125 kg 5x3, military press 50 kg 6x5 o 52,5 kg 5x5, floor press 90 kg 5x4, trazioni +8 kg 6x3 o BW 5x5."
     }
   ]
 }
