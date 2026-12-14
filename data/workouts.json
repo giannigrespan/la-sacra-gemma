@@ -1,4 +1,2272 @@
-[... earlier output omitted: 2269 lines, 62393 characters dropped from the start ...]
+{
+  "workouts": [
+    {
+      "date": "2026-10-19",
+      "exercises": [
+        {
+          "name": "Rematore",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Curl con Ez bar",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 20,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "peso corporeo 83 kg + zavorra 0 kg"
+        },
+        {
+          "name": "Box squat",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 100,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "totalVolume": 5795,
+      "avgIntensity": 0,
+      "analysis": ""
+    },
+    {
+      "date": "2026-10-21",
+      "exercises": [
+        {
+          "name": "Curl con Ez bar",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 35,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 35,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 35,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            }
+          ],
+          "notes": "peso corporeo 83 kg + zavorra 8 kg"
+        },
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "notes": "Peso corporeo 82 kg, sonno 7 h, energia 9/10",
+      "totalVolume": 5765,
+      "avgIntensity": 7,
+      "analysis": ""
+    },
+    {
+      "date": "2026-10-23",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 45,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 45,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 45,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 45,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Salita sul blocco con bilanciere",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 100,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 100,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "totalVolume": 3840,
+      "avgIntensity": 0,
+      "analysis": ""
+    },
+    {
+      "date": "2026-10-26",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Double kettlebell press",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "2 KB da 24 kg (peso = totale 48 kg), ladder 1-2-3 x 5 giri"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "peso corporeo 83 kg + zavorra 0 kg"
+        },
+        {
+          "name": "Suitcase deadlift",
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 32,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 32,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 32,
+              "rpe": null
+            }
+          ],
+          "notes": "KB 32 kg, 5 ripetizioni per lato (10 per serie)"
+        }
+      ],
+      "notes": "",
+      "totalVolume": 7775,
+      "avgIntensity": 0,
+      "analysis": "Volume totale 7.775 kg: stacco 3.300, trazioni 2.075 (83 kg di peso corporeo x 25 ripetizioni), double KB press 1.440, suitcase deadlift 960. Stacco: 110 kg sono circa il 79% del tuo massimale di 140 kg. Hai fatto 30 ripetizioni contro le 21 del 21 ottobre allo stesso carico (+43% di volume), con due serie da 5: ottimo segnale. Trazioni: 25 ripetizioni a 83 kg contro le 15 del 19 ottobre allo stesso peso (+67% di volume); il 21 ottobre avevi fatto 15 ripetizioni a 91 kg (83 + 8), cioè 1.365 kg. Il massimale di 5 ripetizioni con +8 kg equivale a 91 kg totali. Double KB press: 30 ripetizioni per braccio con 24 kg, buon lavoro di volume per la spinta sopra la testa. Suitcase deadlift 32 kg 3x5 per lato, lavoro solido per il core. Suggerimenti: sullo stacco punta a 5 ripetizioni in tutte le serie a 110 kg prima di passare a 112,5 kg; sulla KB press prova la ladder 1-2-3-4; sulle trazioni puoi tornare alla zavorra con +2,5/5 kg (85,5-88 kg totali)."
+    },
+    {
+      "date": "2026-10-28",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "Ladder 1-2-3 x 4 serie, 2x24 kg = 48 kg"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "analysis": "Volume totale 4.152 kg: floor press 2.000 (25 ripetizioni a 80 kg), military press con kettlebell 1.152 (24 ripetizioni con 2x24 kg = 48 kg), squat frontale 1.000 (20 ripetizioni a 50 kg). Intensità media pesata circa 74% del massimale stimato. Squat frontale: 4x5 a 50 kg, 1RM stimato (Epley) 58,3 kg; 50 kg sono il 71% del massimale stimato di 70 kg (dal 5RM di 60 kg). Il 23 ottobre avevi fatto 4x4 allo stesso carico: +1 ripetizione per serie e +25% di volume (1.000 contro 800 kg). RECORD: più ripetizioni a 50 kg e miglior 1RM stimato registrato nel diario (58,3 contro 56,7 kg). Floor press: 5x5 a 80 kg, 1RM stimato 93,3 kg; 80 kg sono l'81% del massimale stimato di 99 kg (dal 5RM di 85 kg). Il 19 ottobre a 80 kg avevi chiuso 3-4-4-4-4 (19 ripetizioni, 1.520 kg): oggi tutte le serie da 5, +32% di volume. RECORD: più ripetizioni a 80 kg e miglior 1RM stimato registrato nel diario (93,3 contro 90,7 kg). Military press con kettlebell 2x24 kg: ladder 1-2-3 per 4 giri, 1RM stimato 52,8 kg; 48 kg sono circa il 69% del massimale stimato della military press col bilanciere (70 kg, confronto indicativo perché le kettlebell sono un esercizio diverso). Rispetto al 26 ottobre hai fatto un giro in meno (24 contro 30 ripetizioni, -20% di volume) con lo stesso carico massimo: nessun record, ma nessun calo di forza. Suggerimenti: nella settimana 2 del programma Grok porta il floor press a 82,5 kg cercando di nuovo 5x5, visto che 80 kg sono usciti puliti; sullo squat frontale passa a 52,5 kg per 4x5 mantenendo la profondità; sulla military press con kettlebell torna a 5 giri della ladder 1-2-3, oppure prova la ladder 1-2-3-4 se il terzo rep resta fluido.",
+      "totalVolume": 4152,
+      "avgIntensity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "exercises": [
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "Ladder 1-2-3 x 5 serie, 2x24 kg = 48 kg"
+        },
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "Corpo libero (peso corporeo 83 kg)"
+        }
+      ],
+      "notes": "",
+      "analysis": "Volume totale 5.705 kg: floor press 1.920 (24 ripetizioni a 80 kg), military press con kettlebell 1.440 (30 ripetizioni con 2x24 kg = 48 kg), trazioni 1.245 (15 ripetizioni a 83 kg di peso corporeo), stacco 1.100 (10 ripetizioni a 110 kg). Intensità media pesata circa 77% del massimale stimato. Floor press: 4x6 a 80 kg, 1RM stimato (Epley) 96,0 kg; 80 kg sono l'81% del massimale stimato di 99 kg (dal 5RM di 85 kg). Il 28 ottobre avevi chiuso 5x5 allo stesso carico (93,3 kg stimati), il 19 ottobre 3-4-4-4-4: oggi 6 ripetizioni per serie, con volume quasi uguale al 28/10 (1.920 contro 2.000 kg, -4%) ma più ripetizioni per serie. RECORD: più ripetizioni a 80 kg (6) e miglior 1RM stimato registrato nel diario (96,0 contro 93,3 kg). Military press con kettlebell 2x24 kg: ladder 1-2-3 per 5 giri, 1RM stimato 52,8 kg; 48 kg sono circa il 69% del massimale stimato della military press col bilanciere (70 kg, confronto indicativo perché le kettlebell sono un esercizio diverso). Sei tornato ai 5 giri del 26 ottobre (30 ripetizioni, 1.440 kg) dopo i 4 del 28 ottobre: +25% di volume rispetto alla sessione precedente. Nessun record, ma il lavoro è di nuovo completo. Stacco: 2x5 a 110 kg, 1RM stimato 128,3 kg; 110 kg sono il 79% del massimale di 140 kg. Le serie da 5 a 110 kg eguagliano il miglior 1RM stimato del diario (21/10 e 26/10), quindi forza stabile. Il volume però è molto più basso: 1.100 kg contro 3.410 del 26/10 (31 ripetizioni), 2.310 del 21/10 e 1.600 del 23/10. Nessun record. Trazioni: 3x5 a corpo libero (83 kg), 1RM stimato 96,8 kg; 83 kg sono il 78% del massimale stimato di 106 kg (dal 5RM di 91 kg con +8 kg). Stesse serie da 5 del 26 ottobre ma con 3 serie invece di 5 (1.245 contro 2.075 kg, -40%); pari volume al 19/10 (5x3). Il miglior 1RM stimato resta quello del 21/10 con +8 kg (100,1 kg). Nessun record. Suggerimenti: nella settimana 2 del programma Grok porta la floor press a 82,5 kg per 5x5; con 6 ripetizioni pulite a 80 kg il carico è pronto a salire. Sullo stacco passa a 112,5 kg ma torna a un volume pieno (almeno 4-5 serie da 4-5 ripetizioni), perché 2 serie da sole non bastano a far progredire il movimento. Sulle trazioni torna a 5x5 a corpo libero oppure aggiungi +2,5 kg (85,5 kg totali) per 3x5; sulla military press con kettlebell, mantenuti i 5 giri della ladder 1-2-3, prova la 1-2-3-4.",
+      "totalVolume": 5705,
+      "avgIntensity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 110,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 110,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "Ladder 1-2-3-3-2, 1-2-3-4-2, 1-2-3-3-3 con 2x24 kg = 48 kg"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 91,
+              "rpe": null
+            }
+          ],
+          "notes": "Zavorra +8 kg (peso corporeo 83 kg + 8 = 91 kg)"
+        },
+        {
+          "name": "Suitcase deadlift",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 32,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 32,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 32,
+              "rpe": null
+            }
+          ],
+          "notes": "32 kg, 6 ripetizioni per lato"
+        }
+      ],
+      "notes": "Settimana 2 programma Grok",
+      "totalVolume": 7983,
+      "avgIntensity": 78,
+      "analysis": "Volume totale 7.983 kg, record di sessione (prima 7.775 kg del 26 ottobre): stacco 4.180 kg (38 ripetizioni a 110 kg), military press con kettlebell 1.680 kg (35 ripetizioni con 2x24 kg), trazioni 1.547 kg (17 ripetizioni a 91 kg), suitcase deadlift 576 kg. Intensità media circa 78% del massimale: stacco 79% dell'1RM di 140 kg, trazioni con +8 kg 86% del massimale stimato, press con kettlebell 69% del military press. RECORD: stacco 6 ripetizioni a 110 kg, nuovo 1RM stimato 132 kg (prima 128,3), e per la prima volta 4 ripetizioni consecutive di press con 2x24 kg, 1RM stimato 54,4 kg (prima 52,8). Trazioni zavorrate: 17 ripetizioni a 91 kg contro le 15 del 21 ottobre, 1RM stimato stabile a 100,1 kg. Rispetto al piano di settimana 2 hai saltato squat frontale, floor press e rematore, ma hai spinto molto sullo stacco (7 serie). Suggerimenti: 1) stacco a 112,5 kg 5x5 la prossima volta, il 110 è ormai lavoro sotto massimale; 2) press con kettlebell: punta a un ladder completo 1-2-3-4 per 3 giri; 3) recupera squat frontale 52,5 kg e floor press 82,5 kg mercoledì, perché questa settimana sono rimasti indietro."
+    },
+    {
+      "date": "2026-11-03",
+      "exercises": [
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere 4x6 a 40 kg, tecnica"
+        },
+        {
+          "name": "Pullover con disco",
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 15,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 15,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 15,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 15,
+              "rpe": null
+            },
+            {
+              "reps": 10,
+              "weight": 15,
+              "rpe": null
+            }
+          ],
+          "notes": "Disco da 15 kg"
+        }
+      ],
+      "notes": "Giorno di riposo attivo: stretching femorali, glutei, quadricipiti e schiena + lavoro leggero di spalle.",
+      "totalVolume": 1710,
+      "avgIntensity": 57,
+      "analysis": "Riposo attivo ben gestito. Military press 40 kg 4x6 = 960 kg al 57% del massimale (e1RM di riferimento 70 kg), e1RM della seduta 48 kg: lavoro tecnico, lontano dal cedimento. INOL military 0,56 (zona ottimale-bassa), volume relativo 13,7. Pullover 15 kg 5x10 = 750 kg, mobilità toracica e dorsali senza massimale di riferimento. Volume totale 1.710 kg, carico basso dopo la seduta pesante del 2/11 (INOL 5,35): ideale per recuperare. Stretching di femorali, glutei, quadricipiti e schiena utile prima di mercoledì. Domani: recupero squat frontale 52,5 kg e floor press 82,5 kg, INOL per esercizio tra 0,4 e 1."
+    },
+    {
+      "date": "2026-11-04",
+      "exercises": [
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "4 ladder 1-2-3 con 2x24 kg"
+        },
+        {
+          "name": "Dip alle parallele",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "A corpo libero (peso corporeo 83 kg), in superserie con floor press"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            }
+          ],
+          "notes": "In superserie con i dip"
+        }
+      ],
+      "notes": "Sessione breve per poco tempo. Settimana 2 programma Grok.",
+      "totalVolume": 4977,
+      "avgIntensity": 75,
+      "analysis": "Sessione breve ma densa: 4.977 kg, intensità media circa 75%, INOL 1,99, volume relativo 36,6. KB press 2x24: 4 ladder 1-2-3 = 24 ripetizioni (1.152 kg) al 79% del massimale (48x8, e1RM 60,8), INOL 1,14; e1RM seduta 52,8, sotto il record di 54,4 (4 ripetizioni del 2/11). Floor press 70 kg 5x5 = 1.750 kg al 71% (e1RM rif. 99,2), INOL 0,85, e1RM 81,7: carico più basso del 28 e 30/10 (80 kg); consolidato, prossima volta 75 kg 5x5 o 70 kg 4x6. Dip alle parallele 5x5 a corpo libero (83 kg) = 2.075 kg in superserie con il floor press, ottimo complemento per tricipiti e petto; senza massimale, fuori dall'INOL. Superserie di spinta: spalle e tricipiti vanno lasciati riposare nella seduta gambe."
+    },
+    {
+      "date": "2026-11-05",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 60,
+              "rpe": null
+            }
+          ],
+          "notes": "50 kg 5 + 60 kg 5×3"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "70 kg 5 + 80 kg 4×6"
+        },
+        {
+          "name": "Rematore",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "80 kg 4×4"
+        }
+      ],
+      "notes": "Settimana 2 programma Grok. Saltati box squat, Bulgarian, suitcase e trazioni.",
+      "totalVolume": 4700,
+      "avgIntensity": 80,
+      "analysis": "Sessione di 4.700 kg, intensità media 80%, INOL 3,46, volume relativo 52,3. Squat frontale: 50 kg ×5 di avvicinamento, poi 60 kg 5×3 (1.150 kg totali). Al 86% del massimale (e1RM rif. 70 kg), INOL 1,22, e1RM seduta 66 kg: salto netto rispetto ai 50 kg 4–5× del 28/10; carico consolidato, prossima volta 62,5 kg 4×3 o 60 kg 5×4. Floor press: 70 kg ×5 + 80 kg 4×6 (2.270 kg). All'81% sui set pesanti, INOL 1,41, e1RM 96 kg (in linea col 30/10 a 80×6). Record di volume sull'esercizio rispetto al 70 kg di ieri. Prossima volta 82,5 kg 4×5 o 80 kg 5×5. Rematore 80 kg 4×4 (1.280 kg) all'81% (e1RM rif. 99 da 90×3), INOL 0,83, e1RM 90,7: molto più pesante del piano a 70 kg 3×8, tecnica da tenere stretta. Saltati box squat, Bulgarian, suitcase e trazioni: la tirata pesante e lo squat alto compensano; domani o venerdì le trazioni a +8 kg 5×5 e un po' di work unilaterale se serve."
+    },
+    {
+      "date": "2026-11-06",
+      "exercises": [
+        {
+          "name": "Military press con kettlebell a un braccio",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 24,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 28,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 24,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 28,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 24,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 28,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 20,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 24,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 28,
+              "rpe": null
+            }
+          ],
+          "notes": "Ladder di peso per braccio: 20 kg ×3, 24 kg ×2, 28 kg ×1, 20 s di recupero tra i pesi, 4 giri. Volume conteggiato su un braccio."
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "8, 6, 6"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "A corpo libero (83 kg)"
+        }
+      ],
+      "notes": "Sessione di spinta e tirata, niente gambe (domani bici). Settimana 2 programma Grok.",
+      "totalVolume": 2832,
+      "avgIntensity": 79,
+      "analysis": "Sessione di 2.832 kg, intensità media 79%, INOL 3,04, volume relativo 28,3. Press KB a un braccio, ladder di peso 20×3 / 24×2 / 28×1 per 4 giri: 544 kg per braccio, singola a 28 kg (e1RM 28,9 per braccio); al 67-93% del massimale a un braccio (30 kg), INOL 1,36. Press 2x24: 8, 6, 6 = 20 ripetizioni (960 kg) al 79% del massimale, INOL 0,95. Record: 8 ripetizioni in serie, e1RM 60,8 kg contro il precedente 54,4 del 2/11, eguagliato il massimale 48×8. Trazioni a corpo libero 6, 4, 3, 3 = 16 ripetizioni (1.328 kg) al 78%, INOL 0,73, e1RM 99,6. Record: 6 ripetizioni a corpo libero (prima 5); calo nelle ultime serie dopo il lavoro di spinta, normale. Prossima volta: press 2x24 puntare a 8, 7, 7; trazioni 5×4 a corpo libero o +8 kg 5×3. Domani bici: niente gambe pesanti fino a lunedì."
+    },
+    {
+      "date": "2026-11-10",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            }
+          ],
+          "notes": "120 kg: 3,4,5,3,4,5"
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "2 ladder 1-2-3-4-4"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "A corpo libero (83 kg)"
+        }
+      ],
+      "notes": "Dopo due uscite in bici (7 e 8/11) e riposo il 9/11.",
+      "totalVolume": 5469,
+      "avgIntensity": 81,
+      "analysis": "Sessione di 5.469 kg, intensità media 81%, INOL 3,70 (duro), volume relativo 54,4. Stacco 120 kg 3,4,5,3,4,5: 24 rep, 2.880 kg, 86% del massimale (140), INOL 1,68. Le 5 rep a 120 danno un e1RM di 140 kg, record di sessione (prima 132) e pari al massimale di riferimento. Military press KB 2x24, 2 ladder 1-2-3-4-4: 28 rep, 1.344 kg, 79%, INOL 1,33; e1RM 54,4 dalle serie da 4. Trazioni a corpo libero 5,4,4,2: 15 rep, 1.245 kg, 78%, INOL 0,69; leggero calo rispetto al 6/11 (6,4,3,3, 16 rep). Prossima volta: stacco 125 kg 5×3 oppure 120 kg 6×4; press KB ladder 1-2-3-4-5 ×2; trazioni BW 5×4."
+    },
+    {
+      "date": "2026-11-13",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 60,
+              "rpe": null
+            }
+          ],
+          "notes": "40 kg ×5, 50 kg ×5, 60 kg 4×4"
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "5, 5, 5, 5, 4, 3, 3 (30 rep totali)"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "70 kg ×5 + 80 kg 5, 5, 5, 4"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "A corpo libero (83 kg), 4×4"
+        }
+      ],
+      "notes": "Dopo rulli l'11/11 e riposo il 12/11.",
+      "totalVolume": 6048,
+      "avgIntensity": 78,
+      "analysis": "Sessione di 6.048 kg, intensità media 78%, INOL 4,72 (molto duro), volume relativo 75,2. Squat frontale 40×5, 50×5 e 60 kg 4×4: 26 rep, 1.410 kg, 77% medio (86% sui set da 60), INOL 1,41, e1RM 68,0 kg. Doppio record sull'esercizio nel diario: miglior e1RM (precedente 66,0 kg del 5/11) e miglior volume (prima 1.150 kg). Military press KB 2x24: 5,5,5,5,4,3,3 (30 rep, 1.440 kg) al 79% del massimale (60,8 kg), INOL 1,43, e1RM 56,0 kg; più volume e densità rispetto ai due ladder del 10/11 (28 rep, 1.344 kg). Floor press 70×5 + 80 kg 5,5,5,4: 24 rep, 1.870 kg, 79% medio (81% sugli 80 kg), INOL 1,15, e1RM 93,3 kg; leggero calo rispetto al 5/11 (80 kg 4×6, 2.270 kg, e1RM 96 kg), comprensibile dopo le 30 rep di press KB. Trazioni a corpo libero 4×4: 16 rep, 1.328 kg, 78%, INOL 0,73, e1RM 94,1 kg; più regolari rispetto al 10/11 (5,4,4,2). Prossima volta: squat frontale 60 kg 4×5 o 62,5 kg 4×3; KB press 2x24 5×5 puliti (o ladder 1-2-3-4-5 ×2); floor press 80 kg 4×5 (magari prima del press KB); trazioni BW 5×4."
+    },
+    {
+      "date": "2026-11-16",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 90,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 125,
+              "rpe": null
+            }
+          ],
+          "notes": "90 kg ×5 ×2, 120 kg ×3, 125 kg 6×3"
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 1,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 2,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "3 ladder: 1-2-3-4-5, 1-2-3-4-3, 1-2-3-4-3 (41 rep)"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 91,
+              "rpe": null
+            }
+          ],
+          "notes": "+8 kg (91 kg totali), 3×3"
+        }
+      ],
+      "notes": "Allenamento fatto con un po' di raffreddore.",
+      "totalVolume": 6297,
+      "avgIntensity": 80,
+      "analysis": "Sessione di 6.297 kg, intensità media 80%, INOL 4,75 (molto duro), volume relativo 65,2, nonostante il raffreddore. Stacco 90×5 ×2, 120×3, poi 125 kg 6×3: 31 rep, 3.510 kg, 81% medio (89% sui set da 125), INOL 2,17, e1RM 137,5 kg. Record: 125 kg è il carico di lavoro più alto nel diario (prima 120 kg del 10/11), con 18 rep invece delle 15 previste (5×3). Military press KB 2x24, 3 ladder 1-2-3-4-5 / 1-2-3-4-3 / 1-2-3-4-3: 41 rep, 1.968 kg, 79%, INOL 1,95, e1RM 56,0 kg. Record di volume sull'esercizio (prima 35 rep e 1.680 kg del 2/11), e prima serie da 5 dentro un ladder. Trazioni +8 kg (91 kg) 3×3: 9 rep, 819 kg, 86%, INOL 0,63, e1RM 100,1 kg, pari al miglior risultato con zavorra. Prossima volta: stacco 130 kg 5×2 oppure 125 kg 5×4; press KB 3 ladder fino a 5 completi; trazioni +8 kg 4×3. Con il raffreddore, domani riposo o bici facile."
+    },
+    {
+      "date": "2026-11-18",
+      "exercises": [
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 8,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "40x8, 70x8, poi 80 kg 5,5,5,5,5,4"
+        },
+        {
+          "name": "Romanian deadlift a una gamba con kettlebell (2x32 kg)",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 64,
+              "rpe": null
+            }
+          ],
+          "notes": "Gamba avanti, 2 KB da 32 kg (64 kg totali), 3x5 per gamba"
+        },
+        {
+          "name": "Military press con kettlebell (2x24 kg)",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            },
+            {
+              "reps": 3,
+              "weight": 48,
+              "rpe": null
+            }
+          ],
+          "notes": "3, 3, 3"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "Corpo libero (83 kg)"
+        }
+      ],
+      "notes": "Registrata a posteriori (inviata il 30/11).",
+      "totalVolume": 6465,
+      "avgIntensity": 74,
+      "analysis": "Volume 6465 kg, intensità media 74% (esclusa RDL senza massimale di riferimento), INOL 2.84. Floor press 3.200 kg: record di volume al momento (prima 2.270 kg il 5/11), 80 kg 5x5+4 con e1RM 93,3. RDL a una gamba 2x32 kg 3x5 per gamba, 1.920 kg. KB press 2x24 3x3 432 kg, leggero (79%). Trazioni BW 3-4-4, 913 kg. Seduta registrata a posteriori il 30/11."
+    },
+    {
+      "date": "2026-11-19",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "40x6, poi 50 kg 5,5,5"
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 40,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere: 40x5, poi 50 kg 5,5,5"
+        },
+        {
+          "name": "Floor press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 70,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 80,
+              "rpe": null
+            }
+          ],
+          "notes": "70x5, poi 80 kg 5,5,5,5"
+        }
+      ],
+      "notes": "Registrata a posteriori (inviata il 30/11).",
+      "totalVolume": 3890,
+      "avgIntensity": 72,
+      "analysis": "Volume 3890 kg, intensità media 72%, INOL 2.51. Squat frontale 990 kg (50 kg 3x5, 71%), military press con bilanciere 950 kg (50 kg 3x5, e1RM 58,3), floor press 1.950 kg (80 kg 4x5, e1RM 93,3). Seduta di carico moderato, il giorno dopo quella del 18/11. Registrata a posteriori il 30/11."
+    },
+    {
+      "date": "2026-11-24",
+      "exercises": [
+        {
+          "name": "Stacco",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 120,
+              "rpe": null
+            }
+          ],
+          "notes": "120 kg 6×5"
+        },
+        {
+          "name": "Military press",
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            },
+            {
+              "reps": 5,
+              "weight": 50,
+              "rpe": null
+            }
+          ],
+          "notes": "Bilanciere 50 kg 6×5"
+        },
+        {
+          "name": "Trazioni",
+          "sets": [
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            },
+            {
+              "reps": 4,
+              "weight": 83,
+              "rpe": null
+            }
+          ],
+          "notes": "A corpo libero (83 kg) 5×4"
+        }
+      ],
+      "notes": "Allenamento in trasferta a Milano, non nella palestra di casa.",
+      "totalVolume": 6760,
+      "avgIntensity": 78,
+      "analysis": "Volume totale 6.760 kg, intensità media 78%, INOL di seduta 4,07 (molto duro). Stacco 120 kg 6×5: 3.600 kg, 30 reps all'86%, INOL 2,10, e1RM 140 kg (eguagliato il miglior e1RM del diario); più reps di sempre a 120 kg (prima 24 il 10/11), secondo volume di sempre dopo i 4.180 kg del 2/11. Military press bilanciere 50 kg 6×5: 1.500 kg, record di volume sul press con bilanciere (prima 1.250 kg il 21/10), 71%, INOL 1,05, e1RM 58,3 kg. Trazioni a corpo libero 5×4: 1.660 kg, 20 reps al 78%, INOL 0,92 (ottimale), e1RM 94,1 kg. Seduta fatta in trasferta a Milano. Suggerimenti: stacco 125 kg 5×4 o 130 kg 5×2; military press 52,5 kg 6×5 o 55 kg 5×5; trazioni 5×5 a corpo libero o +8 kg 4×3."
+    },
+    {
+      "date": "2026-11-25",
+      "exercises": [
+        {
+          "name": "Squat frontale",
+          "sets": [
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            },
+            {
+              "reps": 6,
+              "weight": 60,
+              "rpe": null
+            }
+          ],
+          "notes": ""
+        },
+        {
           "name": "Floor press",
           "sets": [
             {
