@@ -78,6 +78,37 @@ body {
   margin: 0 auto;
 }
 
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.15rem 0 0.85rem;
+}
+
+.site-nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.15rem;
+  padding: 0.28rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(22, 22, 26, 0.72);
+  color: var(--muted);
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.site-nav-link.is-active {
+  border-color: rgba(16, 185, 129, 0.72);
+  background: var(--accent-soft);
+  color: var(--text);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
 .hero {
   padding: 0.4rem 0 1.6rem;
 }
@@ -133,7 +164,9 @@ h2 {
 .stat,
 .panel,
 .session,
-.empty {
+.empty,
+.target-card,
+.schedule-card {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 30%), rgba(22, 22, 26, 0.92);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -580,8 +613,14 @@ h2 {
 
 @media (hover: hover) and (pointer: fine) {
   .session:hover,
-  .stat:hover {
+  .stat:hover,
+  .target-card:hover,
+  .site-nav-link:hover {
     border-color: rgba(16, 185, 129, 0.55);
+  }
+
+  .session:hover,
+  .stat:hover {
     transform: translateY(-2px);
   }
 }
@@ -659,6 +698,7 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .session,
   .stat,
+  .target-card,
   .session-chevron,
   .analysis summary::before {
     transition: none;
@@ -1063,7 +1103,9 @@ h2 {
   .stat,
   .panel,
   .session,
-  .empty {
+  .empty,
+  .target-card,
+  .schedule-card {
     background: var(--card);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -1071,5 +1113,343 @@ h2 {
 
   .chart-panel {
     background: var(--card);
+  }
+}
+
+.stats-kpis {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.stat-value-sm {
+  font-size: clamp(1.35rem, 5.4vw, 1.85rem);
+  line-height: 1.05;
+}
+
+.stat-flag {
+  display: inline-flex;
+  margin-left: 0.4rem;
+  padding: 0.02rem 0.38rem;
+  border: 1px solid rgba(16, 185, 129, 0.55);
+  border-radius: 999px;
+  color: #d1fae5;
+  background: rgba(16, 185, 129, 0.16);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}
+
+.nutrition-panel {
+  margin-top: 0.9rem;
+  padding: 1.05rem 0.7rem 0.95rem;
+}
+
+.weight-progress {
+  padding: 0.35rem 0.55rem 0.7rem 0.7rem;
+}
+
+.weight-progress-note,
+.target-note,
+.meal-note,
+.plan-body p {
+  color: var(--muted);
+}
+
+.weight-progress-note {
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+}
+
+.progress-track,
+.macro-track {
+  height: 0.48rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress-fill,
+.macro-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+
+.macro-fill.is-over {
+  background: #fbbf24;
+}
+
+.target-switch,
+.plan-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.35rem 0.15rem 0.7rem;
+}
+
+.target-switch-btn,
+.plan-tab {
+  min-height: 2.1rem;
+  padding: 0.28rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card-2);
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.target-switch-btn.is-selected,
+.plan-tab.is-selected {
+  border-color: rgba(16, 185, 129, 0.72);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.target-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+}
+
+.target-card {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 0.9rem 0.95rem;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.target-card.is-selected {
+  border-color: rgba(16, 185, 129, 0.72);
+  box-shadow: inset 3px 0 0 var(--accent), var(--shadow);
+}
+
+.target-kicker,
+.schedule-time,
+.meal-time {
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-size: 0.72rem;
+}
+
+.target-card h3,
+.plan-body h3,
+.schedule-card h4,
+.meal-main h4 {
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.target-card h3 {
+  margin: 0.15rem 0 0.2rem;
+  font-size: 1.35rem;
+}
+
+.target-kcal {
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-size: 2rem;
+  line-height: 0.95;
+  margin-bottom: 0.7rem;
+}
+
+.target-kcal span {
+  margin-left: 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.macro-row,
+.day-macro {
+  margin-top: 0.45rem;
+}
+
+.macro-row-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.22rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.macro-row-head span {
+  color: var(--muted);
+}
+
+.macro-pct {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.target-note {
+  margin-top: 0.7rem;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.plan-body {
+  padding: 0.15rem 0.15rem 0.2rem;
+}
+
+.plan-body h3 {
+  margin-bottom: 0.45rem;
+  font-size: 1.15rem;
+}
+
+.plan-body p + p {
+  margin-top: 0.55rem;
+}
+
+.food-prefs {
+  margin: 0.35rem 0 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card-2);
+}
+
+.food-prefs p + p {
+  margin-top: 0.4rem;
+}
+
+.food-prefs strong {
+  color: var(--text);
+}
+
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0.7rem 0;
+}
+
+.schedule-card {
+  padding: 0.7rem 0.8rem 0.75rem;
+}
+
+.schedule-card h4 {
+  margin: 0.12rem 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.schedule-card p + p {
+  margin-top: 0.35rem;
+}
+
+.schedule-card strong {
+  color: var(--text);
+}
+
+.supp-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.4rem;
+  margin: 0.55rem 0 0.8rem;
+}
+
+.supp-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card-2);
+}
+
+.supp-list span {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.day-macros {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.meal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.meal-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.15rem 0.55rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card-2);
+}
+
+.meal-main h4 {
+  font-size: 0.9rem;
+}
+
+.meal-main p {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.meal-macros {
+  grid-column: 1 / -1;
+  color: var(--accent);
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-size: 0.86rem;
+}
+
+.meal-macros span {
+  display: block;
+  color: var(--muted);
+  font-family: var(--font-source), 'Source Sans 3', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+@media (min-width: 760px) {
+  .stats-kpis {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .nutrition-panel {
+    padding: 1.25rem 0.95rem 1.1rem;
+    margin-top: 1.1rem;
+  }
+
+  .target-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .supp-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .meal-row {
+    grid-template-columns: 3.4rem minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .meal-macros {
+    grid-column: auto;
+    text-align: right;
   }
 }

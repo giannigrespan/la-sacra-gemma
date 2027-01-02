@@ -1,0 +1,251 @@
+{
+  "schema": {
+    "description": "Diario alimentare e piano Targeted Keto. Il bot aggiorna weightLog e days su main, come per data/workouts.json. Non modificare schema, profile, targets e plan salvo richiesta esplicita.",
+    "dayTypes": {
+      "rest": "Riposo, keto stretta",
+      "gym": "Palestra, keto forza",
+      "bike": "Bici, Targeted Keto con carboidrati intorno alla seduta"
+    },
+    "weightLogEntry": {
+      "date": "YYYY-MM-DD",
+      "weightKg": "numero, kg",
+      "isIndicative": "true se il peso non è misurato in bilancia",
+      "note": "testo libero, stringa vuota se assente"
+    },
+    "dayEntry": {
+      "date": "YYYY-MM-DD, una voce per giorno",
+      "dayType": "rest | gym | bike",
+      "meals": "array di pasti",
+      "coachNote": "opzionale, nota del coach sul giorno"
+    },
+    "mealEntry": {
+      "time": "HH:MM",
+      "name": "Colazione | Spuntino | Pranzo | Pomeriggio | Cena | altro",
+      "items": "array di stringhe con alimenti e quantità",
+      "kcal": "numero",
+      "proteinG": "numero, grammi",
+      "carbsG": "numero, carboidrati totali in grammi",
+      "netCarbsG": "numero, carboidrati netti in grammi",
+      "fatG": "numero, grammi",
+      "note": "testo libero, stringa vuota se assente"
+    },
+    "exampleDay": {
+      "date": "2027-01-03",
+      "dayType": "gym",
+      "meals": [
+        {
+          "time": "06:00",
+          "name": "Colazione",
+          "items": ["2 uova cotte in olio di cocco", "mezzo avocado", "80 g arrosto di tacchino", "caffè"],
+          "kcal": 420,
+          "proteinG": 48,
+          "carbsG": 2,
+          "netCarbsG": 2,
+          "fatG": 24,
+          "note": ""
+        }
+      ],
+      "coachNote": ""
+    }
+  },
+  "profile": {
+    "name": "Gianni Grespan",
+    "birthDate": "1978-03-07",
+    "ageYears": 48,
+    "heightCm": 187,
+    "sex": "male",
+    "currentWeightKg": 85,
+    "currentWeightIsIndicative": true,
+    "targetWeightKg": 80,
+    "goal": "Perdere 5 kg di grasso preservando la massa muscolare",
+    "protocol": "Targeted Keto",
+    "protocolCode": "TKD",
+    "carbSensitive": true,
+    "noAlcohol": true,
+    "noCuredMeats": true,
+    "ftpW": 262,
+    "training": {
+      "gym": "Palestra in casa, forza, 3 volte a settimana (lunedì, mercoledì, venerdì)",
+      "bike": "Bici 2–3 volte a settimana",
+      "gymDays": ["lunedì", "mercoledì", "venerdì"]
+    },
+    "bmrKcal": 1784,
+    "bmrFormula": "Mifflin-St Jeor: 10×85 + 6,25×187 − 5×48 + 5",
+    "foodPreferences": {
+      "avoid": [
+        "Insaccati e salumi, inclusa la bresaola: i nitrati gli irritano la bocca"
+      ],
+      "proteins": [
+        "pollo",
+        "tacchino",
+        "manzo",
+        "tartare (preferita)",
+        "fegato",
+        "uova",
+        "pesce bianco occasionale: orata o simile, merluzzo"
+      ],
+      "avoidAsStaples": [
+        "salmone",
+        "sgombro"
+      ],
+      "breakfastFat": "mezzo avocado ogni mattina con le uova",
+      "cookingOil": "olio di cocco",
+      "dressingOil": "olio EVO",
+      "snacks": [
+        "mandorle o noci",
+        "parmigiano",
+        "uova sode",
+        "yogurt greco intero",
+        "avanzi di pollo, tacchino o tartare"
+      ]
+    }
+  },
+  "targets": {
+    "rest": {
+      "id": "rest",
+      "label": "Riposo",
+      "protocol": "Keto base",
+      "kcal": 2000,
+      "proteinG": 170,
+      "carbsNetG": 30,
+      "carbsNetMaxG": 30,
+      "fatG": 133,
+      "note": "Giorno di riposo: keto stretta, proteine alte, carboidrati netti al massimo 30 g."
+    },
+    "gym": {
+      "id": "gym",
+      "label": "Palestra",
+      "protocol": "Keto forza",
+      "kcal": 2200,
+      "proteinG": 175,
+      "carbsNetG": 35,
+      "carbsNetMaxG": 35,
+      "fatG": 150,
+      "note": "Giorno di forza: più calorie e grassi, proteine 175 g, carboidrati netti al massimo 35 g."
+    },
+    "bike": {
+      "id": "bike",
+      "label": "Bici",
+      "protocol": "Targeted Keto",
+      "kcal": 2600,
+      "kcalScalable": true,
+      "proteinG": 170,
+      "carbsNetG": 100,
+      "carbsNetMinG": 80,
+      "carbsNetMaxG": 120,
+      "fatG": 140,
+      "fatMinG": 135,
+      "fatMaxG": 145,
+      "note": "Carboidrati netti 80–120 g solo intorno alla seduta. Calorie scalabili in base a kJ e TSS dell'uscita."
+    }
+  },
+  "plan": {
+    "rationale": {
+      "title": "Perché Targeted Keto",
+      "paragraphs": [
+        "Gianni è sensibile ai carboidrati: quando li introduce in modo libero tende ad accumulare grasso. Per questo i giorni di riposo e di palestra restano in keto stretta, con pochi carboidrati netti e proteine alte per preservare la massa magra.",
+        "La bici, soprattutto sopra la soglia o oltre i 60–90 minuti, usa glicogeno. Nel Targeted Keto i carboidrati non spariscono: si concentrano prima, durante e subito dopo la pedalata, poi si torna alla base low-carb.",
+        "L'obiettivo è scendere da circa 85 kg a 80 kg (−5 kg di grasso) senza perdere forza. A FTP 262 W il rapporto peso/potenza passa da 3,08 W/kg a 3,28 W/kg. Niente alcol.",
+        "Niente insaccati né salumi, nemmeno la bresaola: i nitrati gli irritano la bocca. Le proteine di riferimento sono pollo, tacchino, manzo, tartare, fegato e uova; il pesce bianco (orata o merluzzo) resta occasionale."
+      ]
+    },
+    "mealSchedule": [
+      {
+        "time": "06:00",
+        "name": "Colazione",
+        "current": "2 uova all'occhio di bue o omelette, mezzo avocado, arrosto di tacchino, kiwi e mela, caffè.",
+        "keto": "Nei giorni di riposo e palestra togli kiwi e mela. Tieni 2–3 uova cotte in olio di cocco, mezzo avocado, arrosto di tacchino e caffè.",
+        "bike": "Nei giorni di bici kiwi e mela tornano a colazione, insieme a 2–3 uova cotte in olio di cocco, mezzo avocado, arrosto di tacchino e caffè, se la pedalata è in mattinata o a ridosso."
+      },
+      {
+        "time": "11:00",
+        "name": "Spuntino",
+        "current": "Macchiatone e dolce. Da eliminare.",
+        "keto": "Caffè nero o macchiato leggero, più 20–30 g di mandorle o noci, 30 g di parmigiano, un uovo sodo, yogurt greco intero, oppure avanzi di pollo, tacchino o tartare.",
+        "bike": "Se la bici è a metà mattina, lo spuntino può diventare il pre-uscita con i carboidrati previsti per quella durata."
+      },
+      {
+        "time": "13:30",
+        "name": "Pranzo",
+        "current": "Carne e contorno.",
+        "keto": "Pollo, tacchino, manzo, tartare, fegato o uova, con verdure. Cuoci in olio di cocco e condisci a crudo con olio EVO. Ogni tanto pesce bianco: orata o simile, oppure merluzzo.",
+        "bike": "Se hai pedalato in mattinata, il pranzo è il post-uscita: pollo, tacchino, manzo, tartare o uova, più i carboidrati rimasti della quota bici, verdure e olio EVO a crudo."
+      },
+      {
+        "time": "variabile",
+        "name": "Pomeriggio",
+        "current": "Spuntino variabile.",
+        "keto": "Nei giorni di riposo e palestra: yogurt greco intero, parmigiano, mandorle o noci, uova sode, oppure avanzi di pollo, tacchino o tartare.",
+        "bike": "Se pedali nel pomeriggio, questo è il pre-ride: carboidrati mirati in base a durata e intensità, non uno spuntino dolce libero."
+      },
+      {
+        "time": "20:00",
+        "name": "Cena",
+        "current": "Carne e verdura.",
+        "keto": "Pollo, tacchino, manzo, tartare, fegato o uova, con verdure. Cottura in olio di cocco, olio EVO a crudo. Pesce bianco occasionale, orata o merluzzo. Chiudi le proteine della giornata.",
+        "bike": "Se l'uscita è stata lunga o intensa nel pomeriggio, una quota dei carboidrati post-ride può stare a cena con pollo, tacchino, manzo, tartare o uova, poi si torna alla keto."
+      }
+    ],
+    "cyclingCarbs": {
+      "title": "Gestione carboidrati per la bici",
+      "intro": "I carboidrati extra valgono solo nei giorni di bici e solo intorno alla seduta. Fuori da quella finestra resti in keto. Le quantità sono carboidrati netti, da scalare con kJ e TSS.",
+      "guides": [
+        {
+          "id": "short-z2",
+          "label": "Meno di 60 minuti, Z2",
+          "carbsNetG": "0–30 g",
+          "timing": "Spesso bastano acqua, elettroliti e il pasto keto abituale. Se serve, 15–30 g prima di partire. Niente ricarica serale."
+        },
+        {
+          "id": "threshold",
+          "label": "Circa 60 minuti a soglia o rulli",
+          "carbsNetG": "30–60 g",
+          "timing": "20–30 g nei 30–60 minuti prima, 20–30 g durante se la seduta è dura (rulli A/B o soglia). Il resto a fine seduta, insieme alle proteine."
+        },
+        {
+          "id": "long",
+          "label": "Oltre 90 minuti, uscita lunga",
+          "carbsNetG": "60–120 g",
+          "timing": "30–40 g prima, 30–60 g durante (a piccoli sorsi o bocconi ogni 20 minuti), 20–40 g dopo con le proteine. Resta nel tetto giornaliero 80–120 g netti."
+        }
+      ]
+    },
+    "supplements": {
+      "title": "Integrazione ed elettroliti",
+      "morning": [
+        { "name": "Vitamina C", "when": "Mattina" },
+        { "name": "Zinco", "when": "Mattina" },
+        { "name": "Magnesio", "when": "Mattina" },
+        { "name": "NAC", "when": "Mattina" }
+      ],
+      "electrolytes": [
+        {
+          "name": "Sodio",
+          "why": "In keto e col sudore in bici il sodio scende in fretta. Sale nei pasti, brodo o elettroliti, soprattutto nei primi giorni di adattamento e nelle uscite lunghe."
+        },
+        {
+          "name": "Potassio",
+          "why": "Verdure a foglia, avocado e, se serve, un integratore di potassio. Utile contro crampi e calo di tono in keto e dopo la bici."
+        },
+        {
+          "name": "Magnesio",
+          "why": "Già in uso al mattino. In keto e dopo sedute intense aiuta muscoli e sonno; non sostituisce sodio e potassio."
+        }
+      ],
+      "notes": [
+        "Integrazione del mattino invariata: vitamina C, zinco, magnesio, NAC.",
+        "Nei giorni di bici aggiungi elettroliti nella borraccia, soprattutto oltre i 60 minuti o col caldo.",
+        "Niente alcol."
+      ]
+    }
+  },
+  "weightLog": [
+    {
+      "date": "2027-01-02",
+      "weightKg": 85,
+      "isIndicative": true,
+      "note": "Peso indicativo — in attesa di bilancia"
+    }
+  ],
+  "days": []
+}
