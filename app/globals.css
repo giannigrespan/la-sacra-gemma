@@ -166,7 +166,11 @@ h2 {
 .session,
 .empty,
 .target-card,
-.schedule-card {
+.schedule-card,
+.ride-card,
+.week-card,
+.load-window,
+.ride-impact-card {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 30%), rgba(22, 22, 26, 0.92);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -615,7 +619,11 @@ h2 {
   .session:hover,
   .stat:hover,
   .target-card:hover,
-  .site-nav-link:hover {
+  .site-nav-link:hover,
+  .ride-card:hover,
+  .week-card:hover,
+  .load-window:hover,
+  .ride-impact-card:hover {
     border-color: rgba(16, 185, 129, 0.55);
   }
 
@@ -1105,7 +1113,11 @@ h2 {
   .session,
   .empty,
   .target-card,
-  .schedule-card {
+  .schedule-card,
+  .ride-card,
+  .week-card,
+  .load-window,
+  .ride-impact-card {
     background: var(--card);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -1451,5 +1463,242 @@ h2 {
   .meal-macros {
     grid-column: auto;
     text-align: right;
+  }
+
+  .stats-kpis-bici {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .load-windows {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ride-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .week-load {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pmc-note,
+.ride-verdict,
+.ride-impact-note,
+.load-window p:not(.load-window-main):not(.session-kicker),
+.week-card-head p {
+  color: var(--muted);
+}
+
+.pmc-note {
+  margin-top: 0.7rem;
+  font-size: 0.86rem;
+}
+
+.load-windows,
+.week-list,
+.ride-list,
+.ride-impact-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.load-window,
+.week-card,
+.ride-card,
+.ride-impact-card {
+  padding: 0.9rem 0.95rem 1rem;
+}
+
+.load-window-main,
+.ride-tss .volume-num {
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.load-window-main {
+  font-size: clamp(1.8rem, 6vw, 2.4rem);
+  line-height: 0.95;
+  margin: 0.25rem 0 0.35rem;
+}
+
+.load-window-meta {
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+}
+
+.week-card-head,
+.ride-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.week-card-head h3,
+.ride-card h3 {
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.week-card-head p {
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+}
+
+.week-days {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.28rem;
+  margin: 0.75rem 0;
+}
+
+.week-day {
+  min-width: 0;
+  padding: 0.35rem 0.15rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.week-day.has-gym,
+.week-day.has-bike,
+.week-day.has-nutrition {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: var(--accent-soft);
+}
+
+.week-day-name,
+.week-day-marks {
+  display: block;
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.week-day-num {
+  display: block;
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  font-size: 1rem;
+  line-height: 1.1;
+}
+
+.week-day-marks {
+  margin-top: 0.15rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.58rem;
+  line-height: 1.2;
+}
+
+.week-load,
+.ride-metrics {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.week-load li,
+.ride-metrics li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.week-load span,
+.ride-metrics span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.week-load strong,
+.ride-metrics strong {
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ride-tss {
+  text-align: right;
+}
+
+.ride-metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 0.75rem;
+}
+
+.ride-verdict {
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+}
+
+.ride-verdict.is-muted {
+  font-size: 0.84rem;
+}
+
+.ride-link,
+.chart-note a {
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+.ride-link {
+  display: inline-flex;
+  margin-top: 0.7rem;
+  text-decoration: none;
+}
+
+.ride-history-head {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.ride-impact,
+.ride-impact-line {
+  margin: 0.15rem 0 0.7rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+}
+
+.ride-impact-kicker {
+  display: inline-flex;
+  margin-right: 0.4rem;
+  color: var(--accent);
+  font-family: var(--font-oswald), 'Arial Narrow', sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ride-impact-line {
+  margin: 0.45rem 0 0;
+}
+
+.ride-impact-note {
+  margin-top: 0.45rem;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 759px) {
+  .week-day-marks {
+    font-size: 0.52rem;
+  }
+}
+
+@media (min-width: 760px) {
+  .ride-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }

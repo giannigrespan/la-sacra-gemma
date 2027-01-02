@@ -583,7 +583,7 @@ export default function Home() {
           <span className="title-line">La Sacra</span>
           <span className="title-line title-accent">Gemma</span>
         </h1>
-        <p className="lede">Volume, intensità e progressi di ogni sessione.</p>
+        <p className="lede">Volume, intensità e progressi di ogni sessione in palestra.</p>
       </header>
 
       <main>

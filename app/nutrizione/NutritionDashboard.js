@@ -12,6 +12,7 @@ import {
   YAxis,
 } from 'recharts';
 import nutritionData from '../../data/nutrition.json';
+import ridesData from '../../data/rides.json';
 import {
   DAY_TYPE_LABEL,
   firstWeight,
@@ -24,6 +25,7 @@ import {
   wattsPerKg,
   weightProgressPercent,
 } from '../../lib/nutrition';
+import { CYCLOPOWER_URL, addDays, formatDuration, rideKcal, ridesByDate } from '../../lib/rides';
 import SiteNav from '../SiteNav';
 
 const WEEKDAYS = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'];
@@ -193,7 +195,25 @@ function ProgressAgainstTarget({ label, value, target, unit, cap }) {
   );
 }
 
-function DayCard({ day, targets, open, onToggle }) {
+function RideImpact({ rides }) {
+  if (!rides?.length) return null;
+  const tss = rides.reduce((sum, ride) => sum + (Number(ride.tss) || 0), 0);
+  const kj = rides.reduce((sum, ride) => sum + (Number(ride.workKj) || 0), 0);
+  const kcal = rideKcal({ workKj: kj });
+  return (
+    <p className="ride-impact">
+      <span className="ride-impact-kicker">Bici</span>
+      {rides.map((ride) => ride.name).join(' · ')}
+      {' · '}
+      TSS {formatNumber(tss, 0)}
+      {' · '}
+      {formatNumber(kj, 0)} kJ
+      {kcal != null ? ` (≈ ${formatNumber(kcal, 0)} kcal bruciate in bici)` : ''}
+    </p>
+  );
+}
+
+function DayCard({ day, targets, rides, open, onToggle }) {
   const totals = mealTotals(day.meals);
   const target = targetForDayType(targets, day.dayType);
   const panelId = `giorno-${day.date}`;
@@ -218,6 +238,7 @@ function DayCard({ day, targets, open, onToggle }) {
           <span className="session-meta">
             {(day.meals || []).length} {(day.meals || []).length === 1 ? 'pasto' : 'pasti'}
             {target ? ` · target ${formatNumber(target.kcal, 0)} kcal` : ''}
+            {rides?.length ? ` · bici TSS ${formatNumber(rides.reduce((sum, ride) => sum + (Number(ride.tss) || 0), 0), 0)}` : ''}
           </span>
           <span className="session-volume">
             <span className="volume-num">{formatNumber(totals.kcal, 0)}</span>
@@ -227,6 +248,7 @@ function DayCard({ day, targets, open, onToggle }) {
       </h3>
 
       <div id={panelId} className="session-body" hidden={!open}>
+        <RideImpact rides={rides} />
         {target ? (
           <div className="day-macros">
             <ProgressAgainstTarget label="Calorie" value={totals.kcal} target={target.kcal} unit="kcal" />
@@ -289,8 +311,14 @@ export default function NutritionDashboard() {
   const indicative = Boolean(latest?.isIndicative ?? profile.currentWeightIsIndicative);
   const remaining = remainingKg(currentKg, targetKg);
   const progress = weightProgressPercent(startKg, currentKg, targetKg);
-  const wkgNow = wattsPerKg(profile.ftpW, currentKg);
-  const wkgTarget = wattsPerKg(profile.ftpW, targetKg);
+  const ftp = ridesData.ftpWatts || profile.ftpW;
+  const wkgNow = wattsPerKg(ftp, currentKg);
+  const wkgTarget = wattsPerKg(ftp, targetKg);
+  const ridesOnDate = ridesByDate(ridesData.rides);
+  const asOf = ridesData.pmc?.asOf || latest?.date;
+  const recentRideDays = [...new Set((ridesData.rides || []).map((ride) => ride.date))]
+    .filter((date) => asOf && date >= addDays(asOf, -13) && date <= asOf)
+    .sort((a, b) => b.localeCompare(a));
 
   const [dayType, setDayType] = useState('rest');
   const [planTab, setPlanTab] = useState('why');
@@ -351,7 +379,7 @@ export default function NutritionDashboard() {
               <p className="stat-value stat-value-sm">
                 {formatNumber(wkgNow, 2)} → {formatNumber(wkgTarget, 2)}
               </p>
-              <p className="stat-label">W/kg a {formatNumber(profile.ftpW, 0)} W FTP</p>
+              <p className="stat-label">W/kg a {formatNumber(ftp, 0)} W FTP</p>
             </li>
             <li className="stat">
               <p className="stat-value stat-value-sm">{profile.protocol}</p>
@@ -591,6 +619,54 @@ export default function NutritionDashboard() {
           )}
         </section>
 
+        <section className="panel nutrition-panel" aria-labelledby="bici-impatto-heading">
+          <div className="panel-head">
+            <h2 id="bici-impatto-heading">Uscite e budget TKD</h2>
+            <p>
+              TSS e kJ delle pedalate recenti, da leggere insieme a calorie e carboidrati del giorno bici.
+              I W/kg restano allineati a FTP {formatNumber(ftp, 0)} W e all&apos;ultimo peso.
+            </p>
+          </div>
+          {recentRideDays.length === 0 ? (
+            <p className="empty">Nessuna uscita CycloPower negli ultimi 14 giorni.</p>
+          ) : (
+            <div className="ride-impact-list">
+              {recentRideDays.map((date) => {
+                const dayRides = ridesOnDate[date] || [];
+                const logged = days.find((day) => day.date === date);
+                return (
+                  <article className="ride-impact-card" key={date}>
+                    <p className="session-kicker">{formatLongDate(date)}</p>
+                    {dayRides.map((ride) => (
+                      <p key={ride.id} className="ride-impact-line">
+                        <strong>{ride.name}</strong>
+                        {' · '}
+                        {formatDuration(ride.durationSec)}
+                        {' · TSS '}
+                        {formatNumber(ride.tss, 0)}
+                        {' · '}
+                        {formatNumber(ride.workKj, 0)} kJ
+                        {' '}
+                        (≈ {formatNumber(rideKcal(ride), 0)} kcal)
+                      </p>
+                    ))}
+                    <p className="ride-impact-note">
+                      {logged
+                        ? `Diario ${DAY_TYPE_LABEL[logged.dayType] || logged.dayType}: confronta i pasti con il target bici.`
+                        : 'Nessun pasto registrato in questo giorno. Nei giorni di bici il piano prevede 80–120 g di carboidrati netti intorno alla seduta.'}
+                    </p>
+                  </article>
+                );
+              })}
+            </div>
+          )}
+          <p className="chart-note">
+            Dettaglio e analisi su{' '}
+            <a href={CYCLOPOWER_URL} rel="noreferrer" target="_blank">CycloPower</a>
+            {' '}e nella sezione Bici.
+          </p>
+        </section>
+
         <section className="sessions" aria-labelledby="diario-heading">
           <h2 id="diario-heading">Diario alimentare</h2>
           {days.length === 0 ? (
@@ -604,6 +680,7 @@ export default function NutritionDashboard() {
                   key={day.date}
                   day={day}
                   targets={targets}
+                  rides={ridesOnDate[day.date] || []}
                   open={Boolean(openDays[day.date])}
                   onToggle={() => {
                     setOpenDays((current) => ({
