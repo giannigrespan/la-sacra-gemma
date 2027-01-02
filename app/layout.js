@@ -17,7 +17,7 @@ const sourceSans = Source_Sans_3({
 
 export const metadata = {
   title: 'La Sacra Gemma — Diario di allenamento',
-  description: 'Volume, intensità e progressi di ogni sessione in palestra.',
+  description: 'Diario di allenamento e piano alimentare Targeted Keto.',
 };
 
 export const viewport = {

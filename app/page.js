@@ -19,6 +19,7 @@ import maxesData from '../data/maxes.json';
 import { describeSets, summarizeSets } from '../lib/setSummary';
 import { buildStrengthReport, canonicalExerciseName, intensityZone } from '../lib/strength';
 import { buildWorkloadReport, inolZone } from '../lib/workload';
+import SiteNav from './SiteNav';
 
 const strengthReport = buildStrengthReport(workoutsData.workouts, maxesData);
 const workloadReport = buildWorkloadReport(workoutsData.workouts, maxesData);
@@ -575,6 +576,7 @@ export default function Home() {
 
   return (
     <div className="wrap">
+      <SiteNav />
       <header className="hero">
         <p className="kicker">Diario di forza</p>
         <h1>
